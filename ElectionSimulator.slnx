@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="VotingClient/VotingClient.csproj" />
+  <Project Path="VotingCommon/VotingCommon.csproj" />
+  <Project Path="VotingServer/VotingServer.csproj" />
+</Solution>
