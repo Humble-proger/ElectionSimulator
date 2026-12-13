@@ -2,16 +2,8 @@ namespace VotingCommon.Core
 {
     public static class Protocol
     {
-		public const byte VERSION = 0x01;
-        public const int HEADER_SIZE = 6;
+        public const int HEADER_SIZE = 4;
         public const CheckSumType DEFAULT_CHECKSUM = CheckSumType.CRC32;
-
-        [Flags]
-        public enum FrameFlags : byte
-        {
-            None = 0,
-            Encrypted = 1 << 0
-        }
 
         public enum Command : byte
         {
